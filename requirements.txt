@@ -1,4 +1,4 @@
-transformers[torch]==5.10.1
+transformers[torch]==5.25.0
 pandas==2.3.1
 datasets==5.0.1
 sentence_transformers==5.6.0
